@@ -1,7 +1,7 @@
 <div align="center">
   <img
     src="./assets/kayser-banner.png"
-    alt="bayering - Exploring the Universe of Code"
+    alt="Kayser - Exploring the Universe of Code"
     width="100%"
   />
 </div>
@@ -14,7 +14,7 @@
 class GustavoBayer:
     def __init__(self):
         self.name = "Gustavo Bayer"
-        self.username = "bayering"
+        self.username = "Kayser"
         self.education = {
             "degree": "Systems Analysis and Development",
             "institution": "UniCesumar",
@@ -39,7 +39,7 @@ class GustavoBayer:
         return "Exploring technology and building the future, one line of code at a time."
 ```
 
-Hey! I'm Gustavo, also known as **bayering**. 👨‍💻
+Hey! I'm Gustavo, also known as **Kayser**. 👨‍💻
 
 I'm a Systems Analysis and Development graduate from **UniCesumar**, Ponta Grossa - Paraná, Brazil, and currently pursuing a postgraduate degree in **Artificial Intelligence and Machine Learning at PUC Minas**, Belo Horizonte - Minas Gerais, Brazil.
 
@@ -148,7 +148,7 @@ A collection of projects, experiments, and ideas developed throughout my journey
 
 <div align="center">
 
-<a href="https://github.com/bayeringg?tab=repositories">
+<a href="https://github.com/imKayser?tab=repositories">
   <img src="https://img.shields.io/badge/Explore%20My%20Repositories-7B4FD4?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -160,13 +160,13 @@ A collection of projects, experiments, and ideas developed throughout my journey
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=bayeringg&show_icons=true&count_private=true&hide_border=true&bg_color=08081A&title_color=7B4FD4&icon_color=2FD4F4&text_color=E0E8FF&include_all_commits=true" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=imKayser&show_icons=true&count_private=true&hide_border=true&bg_color=08081A&title_color=7B4FD4&icon_color=2FD4F4&text_color=E0E8FF&include_all_commits=true" />
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bayeringg&layout=compact&hide_border=true&bg_color=08081A&title_color=7B4FD4&text_color=E0E8FF" />
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=imKayser&layout=compact&hide_border=true&bg_color=08081A&title_color=7B4FD4&text_color=E0E8FF" />
 
 <br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=bayeringg&hide_border=true&background=08081A&ring=7B4FD4&fire=2FD4F4&currStreakLabel=E0E8FF&sideLabels=E0E8FF&currStreakNum=2FD4F4&sideNums=7B4FD4&dates=8A91B8" />
+<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=imKayser&hide_border=true&background=08081A&ring=7B4FD4&fire=2FD4F4&currStreakLabel=E0E8FF&sideLabels=E0E8FF&currStreakNum=2FD4F4&sideNums=7B4FD4&dates=8A91B8" />
 
 </div>
 
@@ -193,6 +193,6 @@ Technology is a huge part of my life, but there's always room for other passions
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2FD4F4,40:2D5BE3,75:2D1B69,100:08081A&height=120&section=footer" />
 
-**bayering** © 2026
+**Kayser** © 2026
 
 </div>
